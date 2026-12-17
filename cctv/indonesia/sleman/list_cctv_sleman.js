@@ -44,6 +44,10 @@ const list_cctv_sleman = [
         link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SlemanCityHall.stream.m3u8"
     },
     {
+        title: "Simpang Kamndanen",
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KamdanenHariyadi.stream.m3u8"
+    },
+    {
         title: "Merapi Bronggang",
         link: "http://103.71.191.168/8910/hls/live.stream.m3u8"
     },
@@ -69,7 +73,11 @@ const list_cctv_sleman = [
     },
     {
         title: "Kalurahan Pandowoharjo Hadap Utara",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/PendowoUtara.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PendowoUtara.stream.m3u8"
+    },
+    {
+        title: "Kalurahan Pandowoharjo Hadap Selatan",
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PendowoSelatan.stream.m3u8"
     },
     {
         title: "Perempatan Tempel",
