@@ -1,35 +1,47 @@
 const list_cctv_sleman = [
     {
         title: "Simpang Denggung",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/Denggung.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Denggung.stream.m3u8"
     },
     {
         title: "Denggung Hadap Utara",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/DenggungUtara.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungUtara.stream.m3u8"
+    },
+    {
+        title: "Denggung Hadap Barat",
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungBarat.stream.m3u8"
     },
     {
         title: "Denggung Hadap Selatan",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/DenggungSelatan.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungSelatan.stream.m3u8"
     },
     {
-        title: "Denggung Hadap Timur",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/DenggungTimur.stream/playlist.m3u8"
+        title: "Denggung Hadap Timur",  
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungTimur.stream.m3u8"
     },
     {
-        title: "Lapangan Denggung Hadap Selatan",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/LapDenggungUtara.stream/playlist.m3u8"
+        title: "Perpus Sleman Hadap Timur",  
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerpusSlemanTimur.stream.m3u8"
     },
     {
         title: "Lapangan Denggung Hadap Utara",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/LapDenggungSelatan.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/LapDenggungUtara.stream.m3u8"
+    },
+    {
+        title: "Lapangan Denggung Hadap Selatan",
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/LapDenggungSelatan.stream.m3u8"
+    },
+    {
+        title: "Jalan Merbabu Pasar Denggung",
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/JalanMerbabu.stream.m3u8"
     },
     {
         title: "Pertigaan Lapangan Denggung",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/PertigaanLapDenggungTimur.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanLapDenggungTimur.stream.m3u8"
     },
     {
         title: "Denggung Hadap Sleman City Hall (SCH)",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/SlemanCityHall.stream/playlist.m3u8"
+        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SlemanCityHall.stream.m3u8"
     },
     {
         title: "Merapi Bronggang",
