@@ -48,24 +48,40 @@ const list_cctv_sleman = [
         link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KamdanenHariyadi.stream.m3u8"
     },
     {
-        title: "Merapi Bronggang",
-        link: "http://103.71.191.168/8910/hls/live.stream.m3u8"
-    },
-    {
-        title: "Merapi Cangkringan",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/PantauanMerapi_Cangkringan.stream/playlist.m3u8"
-    },
-    {
-        title: "Merapi Turgo",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/PantauanMerapi_Turgo.stream/playlist.m3u8"
-    },
-    {
         title: "Jalan Magelang Murangan hadap utara",
         link: "http://103.71.191.168/8889/hls/live.stream.m3u8"
     },
     {
-        title: "Amplaz",
-        link: "http://103.71.191.168/8912/hls/live.stream.m3u8"
+        title: "Simpang Pingit",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Pingit2.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang DeBritto view Utara",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_DeBritto_View_Utara.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Demangan view timur",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Demangan_View_Timur.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Gramedia Hadap Utara",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Gramedia_2.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Gramedia Utara-Timur",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_gramedia.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Terban view utara",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Terban_View_Utara.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Terban view timur",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Terban_View_Timur.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Terban view barat",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Terban_View_Barat.stream/playlist.m3u8"
     },
     {
         title: "Jembatan Krasak Arah Magelang",
@@ -107,20 +123,4 @@ const list_cctv_sleman = [
         title: "Simpang Monjali Hadap Selatan",
         link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/Perempatan_Monjali.stream/playlist.m3u8"
     },
-    {
-        title: "Tugu Urang Kaliurang",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/TuguKaliurang.stream/playlist.m3u8"
-    },
-    {
-        title: "Kaliurang Arah Jogja",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/TuguKaliurangJogja.stream/playlist.m3u8"
-    },
-    {
-        title: "Kaliurang Arah Wisma",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/TuguKaliurangWisma.stream/playlist.m3u8"
-    },
-    {
-        title: "Merapi View Klangon",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/ViewBukitKlangon.stream/playlist.m3u8"
-    }
 ]
