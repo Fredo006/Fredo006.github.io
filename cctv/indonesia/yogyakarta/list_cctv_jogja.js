@@ -1,31 +1,63 @@
 const list_cctv_jogja = [
     {
-        title: "Depan Stasiun Tugu",
+        title: "Simpang Tugu",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Tugu.stream/playlist.m3u8"
+    },
+    {
+        title: "Malioboro Utara Inna",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_21_Utara_Inna_Malioboro.stream/playlist.m3u8"
+    },
+    {
+        title: "Malioboro Utara Teteg (Stasiun Tugu Pintu Timur)",
         link: "https://cctvjss.jogjakota.go.id/margo-utomo/Wisma-Ratih.stream/playlist.m3u8"
     },
     {
-        title: "Tugu dari atas",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/ViewTugu.stream/playlist.m3u8"
+        title: "Malioboro Selatan Teteg",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_1_Selatan_Teteg.stream/playlist.m3u8"
     },
     {
-        title: "Tugu view simpang",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/ViewSimpangTugu.stream/playlist.m3u8"
+        title: "Malioboro Simpang Pajeksan Suryatmajan",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_22_Simpang_Pajeksan_Suryatmajan.stream/playlist.m3u8"
     },
     {
-        title: "Tugu",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/Tugu2.stream/playlist.m3u8"
+        title: "Malioboro Kepatihan",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_10_Kepatihan.stream/playlist.m3u8"
     },
     {
-        title: "Alun - Alun Kidul",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/ViewAlunAlunKidul.stream/playlist.m3u8"
+        title: "Malioboro Terang Bulan",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_11_Terang_Bulan.stream/playlist.m3u8"
     },
     {
-        title: "Titik Nol Kilometer (view dari BNI)",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/ViewNolKilo.stream/playlist.m3u8"
+        title: "Malioboro Mall Selatan",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_7_Mall_Selatan.stream/playlist.m3u8"
     },
     {
-        title: "Titik Nol Kilometer hadap BNI",
-        link: "https://cctv.jogjaprov.go.id/cctv-proxy/atcs-kota/KMNol.stream/playlist.m3u8"
+        title: "Malioboro Depan BPD Kepatihan",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_23_Depan_BPD_Kepatihan.stream/playlist.m3u8"
+    },
+    {
+        title: "Malioboro Ramayana",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_12_Ramayana.stream/playlist.m3u8"
+    },
+    {
+        title: "Titik Nol Kilometer view timur",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/NolKm_Timur.stream/playlist.m3u8"
+    },
+    {
+        title: "Titik Nol Kilometer",
+        link: "https://cctvjss.jogjakota.go.id/atcs/ATCS_kmnol.stream/playlist.m3u8"
+    },
+    {
+        title: "Titik Nol Kilometer view utara",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/NolKm_Utara.stream/playlist.m3u8"
+    },
+    {
+        title: "Titik Nol Kilometer view gedung agung",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/NolKm_GdAgung.stream/playlist.m3u8"
+    },
+    {
+        title: "Simpang Reksobayan (hadap beringharjo)",
+        link: "https://cctvjss.jogjakota.go.id/malioboro/Malioboro_24_Simpang_Reksobayan.stream/playlist.m3u8"
     },
     {
         title: "Depan Mall Malioboro Hadap Utara",
